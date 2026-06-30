@@ -1,8 +1,6 @@
  Online Chess Game
 A complete two-player chess game that runs entirely in your browser. No server, no downloads – just pure HTML, CSS, and JavaScript.
 
-https://via.placeholder.com/800x400?text=Chess+Game+Screenshot
-
 🎯 Features
 Full Chess Rules – All pieces move according to official chess rules
 
